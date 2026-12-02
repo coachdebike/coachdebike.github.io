@@ -76,7 +76,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);bac
 .stepper button:hover{background:var(--sky)}
 .stepper output{min-width:36px;text-align:center;font-family:var(--display);font-weight:800;font-size:1.5rem}
 .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:14px 0 4px;border-top:1px solid var(--line)}
-.seg legend{font-weight:700;padding:0;margin-bottom:8px}
+.seg legend{font-weight:700;padding:0;margin-bottom:2px;float:left;width:100%;grid-column:1/-1}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 .seg input{position:absolute;opacity:0;pointer-events:none}
 .seg label{display:block;text-align:center;border:2px solid var(--line);border-radius:var(--r-sm);padding:9px 4px;font-size:.9rem;font-weight:700;cursor:pointer;line-height:1.2}
@@ -91,6 +91,16 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .price .per{color:var(--ink-soft);font-size:.95rem;text-align:right}
 .calc .btn{width:100%}
 .calc .note{font-size:.85rem;color:var(--ink-soft);margin:12px 0 0;text-align:center;max-width:none}
+
+
+.seg3{grid-template-columns:repeat(3,1fr)}.seg2{grid-template-columns:1fr 1fr}
+.grid2{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.grid2 .row{flex-direction:column;align-items:flex-start;gap:8px}
+.sqft{display:flex;align-items:center;gap:8px}
+.sqft input{width:110px;font:800 1.25rem var(--display);padding:8px 10px;border:2px solid var(--ink);border-radius:var(--r-sm);color:var(--ink);text-align:right}
+.calc select,.calc input[type=date]{font:inherit;font-weight:700;padding:9px 10px;border:2px solid var(--ink);border-radius:var(--r-sm);background:#fff;color:var(--ink);max-width:100%}
+.calc .stepper button{width:40px;height:40px}
+#freqset[hidden]{display:none}
 
 /* proof bar */
 .bar{border-block:1px solid var(--line);background:var(--paper);padding:18px 0}
@@ -201,6 +211,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .sticky .call{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
 
 @media (max-width:900px){
+  .grid2{grid-template-columns:1fr 1fr;column-gap:12px}
+  .seg3 label{font-size:.82rem}
   section{padding:64px 0}
   .hero .wrap,.benefit,.owner,.book{grid-template-columns:1fr;gap:32px}
   .benefit.flip .media{order:0}
@@ -210,6 +222,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .top nav .phone{display:none}
   .hero-photo{display:none}
   .seg{grid-template-columns:1fr 1fr}
+  .seg.seg3{grid-template-columns:repeat(3,1fr)}
+  .seg3 label{padding:9px 2px}
   .hero .wrap{display:flex;flex-direction:column;gap:28px}
   .hero .wrap > div:first-child{display:contents}
   .hero h1{order:1;margin-bottom:-12px}.hero .lede{order:2}.hero .calc{order:3}.hero .checks{order:4;margin-top:0}
@@ -255,22 +269,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <h2>Your price, right now</h2>
       <p class="sub">Tell us about your home. The price updates as you go.</p>
 
-      <div class="row"><span class="lab" id="lb-bed">Bedrooms</span>
-        <div class="stepper" role="group" aria-labelledby="lb-bed">
-          <button type="button" data-k="bed" data-d="-1" aria-label="Fewer bedrooms">−</button>
-          <output id="bed" aria-live="polite">3</output>
-          <button type="button" data-k="bed" data-d="1" aria-label="More bedrooms">+</button>
-        </div>
+      <fieldset class="seg seg3">
+        <legend>Type of cleaning</legend>
+        <span><input type="radio" name="type" id="t1" value="surface" checked><label for="t1">Standard<small>surface clean</small></label></span>
+        <span><input type="radio" name="type" id="t2" value="deep"><label for="t2">Deep<small>top to bottom</small></label></span>
+        <span><input type="radio" name="type" id="t3" value="post"><label for="t3">Post-construction<small>dust &amp; debris</small></label></span>
+      </fieldset>
+
+      <div class="row"><label for="sqft">Square footage</label>
+        <div class="sqft"><input id="sqft" type="number" inputmode="numeric" min="500" max="10000" step="100" value="2000"><span>sq ft</span></div>
       </div>
-      <div class="row"><span class="lab" id="lb-bath">Bathrooms</span>
-        <div class="stepper" role="group" aria-labelledby="lb-bath">
-          <button type="button" data-k="bath" data-d="-1" aria-label="Fewer bathrooms">−</button>
-          <output id="bath" aria-live="polite">2</output>
-          <button type="button" data-k="bath" data-d="1" aria-label="More bathrooms">+</button>
-        </div>
+      <div class="grid2">
+        <div class="row"><span class="lab" id="lb-bed">Bedrooms</span>
+          <div class="stepper" role="group" aria-labelledby="lb-bed">
+            <button type="button" data-k="bed" data-d="-1" aria-label="Fewer bedrooms">−</button><output id="bed" aria-live="polite">3</output><button type="button" data-k="bed" data-d="1" aria-label="More bedrooms">+</button>
+          </div></div>
+        <div class="row"><span class="lab" id="lb-bath">Bathrooms</span>
+          <div class="stepper" role="group" aria-labelledby="lb-bath">
+            <button type="button" data-k="bath" data-d="-1" aria-label="Fewer bathrooms">−</button><output id="bath" aria-live="polite">2</output><button type="button" data-k="bath" data-d="1" aria-label="More bathrooms">+</button>
+          </div></div>
+        <div class="row"><span class="lab" id="lb-ppl">People at home</span>
+          <div class="stepper" role="group" aria-labelledby="lb-ppl">
+            <button type="button" data-k="ppl" data-d="-1" aria-label="Fewer people">−</button><output id="ppl" aria-live="polite">3</output><button type="button" data-k="ppl" data-d="1" aria-label="More people">+</button>
+          </div></div>
+        <div class="row"><label for="pets">Pets</label>
+          <select id="pets"><option value="none">No pets</option><option value="low">Yes, little shedding</option><option value="high">Yes, they shed a lot</option></select></div>
       </div>
 
-      <fieldset class="seg">
+      <fieldset class="seg seg2">
+        <legend>How dirty is it right now?</legend>
+        <span><input type="radio" name="build" id="b1" value="normal" checked><label for="b1">Normal<small>regular upkeep</small></label></span>
+        <span><input type="radio" name="build" id="b2" value="heavy"><label for="b2">Heavier build-up<small>it's been a while</small></label></span>
+      </fieldset>
+
+      <fieldset class="seg" id="freqset">
         <legend>How often?</legend>
         <span><input type="radio" name="freq" id="f1" value="weekly"><label for="f1">Weekly<small>save 20%</small></label></span>
         <span><input type="radio" name="freq" id="f2" value="biweekly" checked><label for="f2">Every 2 wks<small>save 15%</small></label></span>
@@ -278,16 +310,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <span><input type="radio" name="freq" id="f4" value="once"><label for="f4">One time<small>&nbsp;</small></label></span>
       </fieldset>
 
-      <label class="toggle"><input type="checkbox" id="deep"><span>Start with a deep clean<small>Recommended if it's been over a month. Inside oven and fridge included.</small></span></label>
+      <div class="row"><label for="when">Preferred date</label>
+        <input id="when" type="date"></div>
 
       <div class="price">
-        <div><div class="num" id="total">$153</div></div>
-        <div class="per" id="per">per clean, every 2 weeks</div>
+        <div><div class="num" id="total">$0</div></div>
+        <div class="per" id="per"></div>
       </div>
       <a class="btn" href="#book" id="bookBtn">Book this clean</a>
       <p class="proof-line"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by 37 Tampa families on Google</p>
       <p class="note">Your price is confirmed by text before the first visit. No contract, cancel anytime.</p>
-    </div>
+    </div></div>
   </div>
 </section>
 
@@ -536,28 +569,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <script>
 (function(){
-  var s={bed:3,bath:2}, lim={bed:[1,6],bath:[1,5]};
+  var s={bed:3,bath:2,ppl:3}, lim={bed:[1,8],bath:[1,8],ppl:[1,12]};
   var disc={weekly:.20,biweekly:.15,monthly:.10,once:0};
-  var label={weekly:"per clean, every week",biweekly:"per clean, every 2 weeks",monthly:"per clean, once a month",once:"for a one-time clean"};
-  var short={weekly:"weekly",biweekly:"every 2 weeks",monthly:"monthly",once:"one time"};
-  function freq(){return document.querySelector('input[name=freq]:checked').value}
+  var flabel={weekly:"per clean, every week",biweekly:"per clean, every 2 weeks",monthly:"per clean, once a month",once:"for a one-time clean"};
+  var fshort={weekly:"weekly",biweekly:"every 2 weeks",monthly:"monthly",once:"one time"};
+  var tname={surface:"Standard clean",deep:"Deep clean",post:"Post-construction clean"};
+  function val(n){return document.querySelector('input[name='+n+']:checked').value}
+  var when=document.getElementById('when');
+  (function(){var d=new Date();d.setDate(d.getDate()+1);when.min=d.toISOString().slice(0,10);var w=new Date();w.setDate(w.getDate()+21);when.value=w.toISOString().slice(0,10)})();
+  function leadMult(){ // hidden adjustment for short notice
+    if(!when.value)return 1;
+    var t=new Date(when.value+'T12:00:00'),n=new Date();n.setHours(12,0,0,0);
+    var days=Math.round((t-n)/864e5);
+    if(days<=2)return 1.10; if(days<=5)return 1.05; if(days<=11)return 1.03; if(days<=20)return 1.02; return 1;
+  }
   function calc(){
-    var base=60+s.bed*22+s.bath*28;
-    var f=freq(), price=Math.round(base*(1-disc[f]));
-    var deep=document.getElementById('deep').checked;
-    document.getElementById('bed').textContent=s.bed;
-    document.getElementById('bath').textContent=s.bath;
-    document.getElementById('total').textContent='$'+price;
-    var per=label[f];
-    if(deep && f!=='once'){per+=' · first deep clean $'+Math.round(base*1.6)}
-    if(deep && f==='once'){document.getElementById('total').textContent='$'+Math.round(base*1.6);per='for a one-time deep clean'}
-    document.getElementById('per').textContent=per;
-    document.getElementById('sum').textContent=s.bed+' bed · '+s.bath+' bath · '+short[f]+' · '+document.getElementById('total').textContent+(f==='once'?'':' per clean')+(deep?' · deep clean first':'');
+    var sq=Math.min(10000,Math.max(500,+document.getElementById('sqft').value||0));
+    var deep=100+30*s.bed+40*s.bath+0.08*sq;          // 5/5/5000 deep = $850
+    var type=val('type'), build=val('build'), pets=document.getElementById('pets').value;
+    var p = type==='surface' ? deep*0.6 : type==='deep' ? deep : deep*5;
+    if(build==='heavy') p*=990/850;
+    if(s.ppl>4) p*=1+0.05*(s.ppl-4);
+    if(pets==='low') p*=1.05; if(pets==='high') p*=1.10;
+    p*=leadMult();
+    var freqset=document.getElementById('freqset'), f='once';
+    freqset.hidden = type!=='surface';
+    if(type==='surface'){f=val('freq');p*=1-disc[f]}
+    var price=Math.round(p/5)*5;
+    ['bed','bath','ppl'].forEach(function(k){document.getElementById(k).textContent=s[k]});
+    document.getElementById('total').textContent='$'+price.toLocaleString('en-US');
+    document.getElementById('per').textContent= type==='surface' ? flabel[f] : 'for a one-time '+(type==='deep'?'deep clean':'post-construction clean');
+    document.getElementById('sum').textContent=tname[type]+' · '+s.bed+' bed · '+s.bath+' bath · '+sq.toLocaleString('en-US')+' sq ft · '+(type==='surface'?fshort[f]+' · ':'')+'$'+price.toLocaleString('en-US')+(type==='surface'&&f!=='once'?' per clean':'');
   }
   document.querySelectorAll('.stepper button').forEach(function(b){
     b.addEventListener('click',function(){var k=b.dataset.k,v=s[k]+(+b.dataset.d);if(v>=lim[k][0]&&v<=lim[k][1]){s[k]=v;calc()}});
   });
-  document.querySelectorAll('input[name=freq],#deep').forEach(function(i){i.addEventListener('change',calc)});
+  document.querySelectorAll('.calc input,.calc select').forEach(function(i){i.addEventListener('input',calc);i.addEventListener('change',calc)});
   calc();
 
   // tabs
