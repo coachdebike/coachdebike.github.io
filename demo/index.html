@@ -623,7 +623,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     var type=val('type'), build=val('build'), pets=document.getElementById('pets').value;
     var p = type==='surface' ? deep*0.6 : type==='deep' ? deep : deep*5;
     if(build==='heavy') p*=990/850;
-    if(s.ppl>3) p*=1+0.03*(s.ppl-3);
+    if(s.ppl>3){var fee = sq>=3500?25 : sq>=2500?20 : sq>1500?15 : 10; p+=fee*(s.ppl-3);} // $ per person from the 4th
     if(pets==='low') p*=1.05; if(pets==='high') p*=1.10;
     p*=leadMult();
     var freqset=document.getElementById('freqset'), f='once';
