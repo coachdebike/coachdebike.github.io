@@ -25,7 +25,7 @@ img{max-width:100%;display:block}
 a{color:var(--pool)}
 :focus-visible{outline:3px solid var(--pool);outline-offset:3px;border-radius:4px}
 h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
-h1{font-size:clamp(2.4rem,5.4vw,4.1rem);font-weight:800}
+h1{font-size:clamp(2.2rem,4.6vw,3.6rem);font-weight:800}
 h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
 h3{font-size:1.25rem;font-weight:600}
 p{margin:0 0 1em;max-width:62ch}
@@ -56,7 +56,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);bac
 .stars{color:#E8A300;letter-spacing:1px}
 
 /* hero */
-.hero{padding:56px 0 72px;background:linear-gradient(180deg,var(--sky) 0%,var(--paper) 100%)}
+.hero{padding:36px 0 72px;background:linear-gradient(180deg,var(--sky) 0%,var(--paper) 100%)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
 .hero .lede{font-size:1.2rem;color:var(--ink-soft);max-width:34ch}
 .checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
@@ -95,12 +95,21 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 
 .seg3{grid-template-columns:repeat(3,1fr)}.seg2{grid-template-columns:1fr 1fr}
 .grid2{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
-.grid2 .row{flex-direction:column;align-items:flex-start;gap:8px}
+.grid2 .row{flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.calc select{width:100%}
+.calc input[type=date]{max-width:58%}
 .sqft{display:flex;align-items:center;gap:8px}
 .sqft input{width:110px;font:800 1.25rem var(--display);padding:8px 10px;border:2px solid var(--ink);border-radius:var(--r-sm);color:var(--ink);text-align:right}
 .calc select,.calc input[type=date]{font:inherit;font-weight:700;padding:9px 10px;border:2px solid var(--ink);border-radius:var(--r-sm);background:#fff;color:var(--ink);max-width:100%}
 .calc .stepper button{width:40px;height:40px}
 #freqset[hidden]{display:none}
+
+
+.hero-reviews{margin:22px 0 4px;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);max-width:520px}
+.hr-head{margin:0 0 10px;font-size:.98rem}
+.hero-reviews figure{margin:0;padding:8px 0;border-top:1px solid var(--line)}
+.hero-reviews blockquote{margin:0;font-weight:700;line-height:1.35}
+.hero-reviews figcaption{font-size:.85rem;color:var(--ink-soft)}
 
 /* proof bar */
 .bar{border-block:1px solid var(--line);background:var(--paper);padding:18px 0}
@@ -222,11 +231,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .top nav .phone{display:none}
   .hero-photo{display:none}
   .seg{grid-template-columns:1fr 1fr}
-  .seg.seg3{grid-template-columns:repeat(3,1fr)}
+  .seg.seg3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .calc{min-width:0;width:100%;padding:20px}
+  .seg span{min-width:0}.seg label{overflow-wrap:anywhere}
   .seg3 label{padding:9px 2px}
   .hero .wrap{display:flex;flex-direction:column;gap:28px}
   .hero .wrap > div:first-child{display:contents}
-  .hero h1{order:1;margin-bottom:-12px}.hero .lede{order:2}.hero .calc{order:3}.hero .checks{order:4;margin-top:0}
+  .hero h1{order:1;margin-bottom:-12px}.hero .lede{order:2;margin-bottom:-8px}.hero-reviews{order:3;margin:0}.hero .calc{order:4}.hero .checks{order:5;margin-top:0}
+  .hero-reviews figure:last-child{display:none}
+  .hero h1{font-size:2.15rem}
   .logo{font-size:1.15rem;white-space:nowrap}
   .btn.small{white-space:nowrap;padding:10px 16px}
   .hero{padding-top:36px}
@@ -257,6 +270,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div>
       <h1>Come home to a house that's actually clean.</h1>
       <p class="lede">Brazilian-style deep cleaning in Tampa. We move the furniture, clean what's underneath, and send the same trusted cleaner every visit.</p>
+      <div class="hero-reviews">
+        <p class="hr-head"><span class="stars" aria-hidden="true">★★★★★</span> <b>4.9/5</b> from 37 Tampa families on Google</p>
+        <figure><blockquote>"Luana is the first one who actually cleaned under the beds."</blockquote><figcaption>Jessica Moore, Brandon</figcaption></figure>
+        <figure><blockquote>"The shower glass looks new. I didn't know that was possible."</blockquote><figcaption>David Ramirez, South Tampa</figcaption></figure>
+      </div>
       <ul class="checks">
         <li>See your exact price in 30 seconds. No home visit.</li>
         <li>Licensed and insured LLC, owner on every first clean.</li>
