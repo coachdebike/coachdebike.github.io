@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luana Clean Co. | House Cleaning in Tampa, FL</title>
+<meta name="description" content="Brazilian-style deep house cleaning in Tampa, Brandon and Riverview. Same trusted cleaner every visit. See your price in 30 seconds.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0F2747; --ink-soft:#3D5370; --sky:#EAF3FA; --paper:#FFFFFF;
+  --sun:#FFC93C; --sun-deep:#F2B200; --pool:#1F6F8B; --line:#D5E3EE; --ok:#1E7A4F;
+  --r-lg:22px; --r-sm:10px;
+  --display:"Bricolage Grotesque", "Arial Narrow", sans-serif;
+  --body:"Atkinson Hyperlegible", Verdana, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;display:block}
+a{color:var(--pool)}
+:focus-visible{outline:3px solid var(--pool);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.4vw,4.1rem);font-weight:800}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:88px 0}
+.tint{background:var(--sky)}
+
+/* demo notice */
+.demo{background:var(--ink);color:#fff;font-size:.875rem;text-align:center;padding:8px 16px}
+.demo strong{color:var(--sun)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.35rem;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}
+.logo span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);font-size:1rem}
+.top nav{display:flex;align-items:center;gap:18px}
+.phone{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:700;font-size:1.05rem;
+  background:var(--sun);color:var(--ink);border:0;border-radius:999px;padding:15px 28px;text-decoration:none;cursor:pointer;
+  box-shadow:0 2px 0 var(--sun-deep);transition:transform .12s ease, box-shadow .12s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 4px 0 var(--sun-deep)}
+.btn:active{transform:translateY(1px);box-shadow:0 1px 0 var(--sun-deep)}
+.btn.small{padding:10px 20px;font-size:.95rem}
+.proof-line{font-size:.9rem;color:var(--ink-soft);margin:10px 0 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.stars{color:#E8A300;letter-spacing:1px}
+
+/* hero */
+.hero{padding:56px 0 72px;background:linear-gradient(180deg,var(--sky) 0%,var(--paper) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.hero .lede{font-size:1.2rem;color:var(--ink-soft);max-width:34ch}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.hero-photo{margin-top:34px;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/2;background:var(--line)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+
+/* calculator: the signature element */
+.calc{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-lg);padding:28px;box-shadow:10px 10px 0 var(--ink);position:relative}
+.calc h2{font-size:1.7rem;margin-bottom:4px}
+.calc .sub{color:var(--ink-soft);margin-bottom:20px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.row label,.row .lab{font-weight:700}
+.stepper{display:flex;align-items:center;gap:6px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);font-size:1.35rem;font-weight:700;color:var(--ink);cursor:pointer;line-height:1}
+.stepper button:hover{background:var(--sky)}
+.stepper output{min-width:36px;text-align:center;font-family:var(--display);font-weight:800;font-size:1.5rem}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:14px 0 4px;border-top:1px solid var(--line)}
+.seg legend{font-weight:700;padding:0;margin-bottom:8px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:block;text-align:center;border:2px solid var(--line);border-radius:var(--r-sm);padding:9px 4px;font-size:.9rem;font-weight:700;cursor:pointer;line-height:1.2}
+.seg label small{display:block;font-weight:400;color:var(--ok);font-size:.78rem}
+.seg input:checked + label{border-color:var(--ink);background:var(--sky)}
+.seg input:focus-visible + label{outline:3px solid var(--pool);outline-offset:2px}
+.toggle{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line);cursor:pointer}
+.toggle input{width:22px;height:22px;accent-color:var(--ink)}
+.toggle span small{display:block;color:var(--ink-soft);font-weight:400;font-size:.88rem}
+.price{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:18px 0 16px;padding-top:16px;border-top:2px solid var(--ink)}
+.price .num{font-family:var(--display);font-weight:800;font-size:3.2rem;line-height:1}
+.price .per{color:var(--ink-soft);font-size:.95rem;text-align:right}
+.calc .btn{width:100%}
+.calc .note{font-size:.85rem;color:var(--ink-soft);margin:12px 0 0;text-align:center;max-width:none}
+
+/* proof bar */
+.bar{border-block:1px solid var(--line);background:var(--paper);padding:18px 0}
+.bar ul{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.bar li{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.98rem}
+.bar svg{flex:none}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px;counter-reset:s}
+.step{counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--sun);font-family:var(--display);font-weight:800;font-size:1.5rem;margin-bottom:16px}
+.center{text-align:center}.center p{margin-inline:auto}
+
+/* benefits */
+.benefit{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.benefit + .benefit{margin-top:80px}
+.benefit.flip .media{order:2}
+.media{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/2;background:var(--line)}
+.media img{width:100%;height:100%;object-fit:cover}
+.benefit .proof{font-weight:700;color:var(--pool)}
+
+/* scan list */
+.scan{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-top:36px}
+.scan div{border-left:4px solid var(--sun);padding-left:16px}
+.scan b{display:block;font-family:var(--display);font-size:1.15rem}
+.scan span{color:var(--ink-soft);font-size:.97rem}
+
+/* mid cta */
+.midcta{background:var(--ink);color:#fff;padding:64px 0}
+.midcta .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.midcta h2{margin:0;color:#fff;max-width:20ch}
+.midcta .proof-line{color:#C9D7E6}
+
+/* included */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 0}
+.tabs button{font:700 1rem var(--body);padding:11px 20px;border-radius:999px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.panel{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px}
+.panel ul{columns:2;column-gap:40px;margin:0;padding-left:20px}
+.panel li{margin-bottom:8px;break-inside:avoid}
+.panel li.deep{color:var(--pool)}
+.legend{font-size:.9rem;color:var(--ink-soft);margin-top:14px}
+.legend b{color:var(--pool)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.review{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px}
+.review .who{display:flex;align-items:center;gap:12px;margin-top:16px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font-weight:700;color:var(--ink)}
+.review .who small{display:block;color:var(--ink-soft)}
+.review mark{background:linear-gradient(transparent 55%,#FFE7A3 55%);color:inherit;font-weight:700}
+.rating-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.rating-head .big{font-family:var(--display);font-weight:800;font-size:2.4rem}
+
+/* owner */
+.owner{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.owner .media{aspect-ratio:4/5}
+.owner blockquote{margin:0 0 18px;font-family:var(--display);font-weight:600;font-size:1.45rem;line-height:1.3}
+.sig{font-weight:700}
+
+/* compare */
+.compare{width:100%;border-collapse:collapse;margin-top:34px;background:var(--paper);border-radius:var(--r-lg);overflow:hidden}
+.compare th,.compare td{padding:16px 18px;text-align:center;border-bottom:1px solid var(--line)}
+.compare th:first-child,.compare td:first-child{text-align:left}
+.compare thead th{font-family:var(--display);font-size:1.05rem;background:var(--sky)}
+.compare thead th.us{background:var(--ink);color:#fff}
+.compare td.us{background:#FFF8E1;font-weight:700}
+.yes{color:var(--ok);font-weight:700}.no{color:#B54141}.meh{color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:780px;margin:30px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.1rem;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--display);font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+
+/* gallery */
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.strip{grid-auto-rows:320px}.strip .media{aspect-ratio:auto;height:100%}
+
+/* final */
+.final{background:var(--sun);text-align:center}
+.final h2{max-width:18ch;margin-inline:auto}
+.final .btn{background:var(--ink);color:#fff;box-shadow:0 2px 0 #000}
+.guarantee{display:inline-flex;gap:10px;align-items:center;margin-top:20px;font-weight:700}
+.final .proof-line{justify-content:center;color:var(--ink)}
+
+/* booking form */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+form.req{background:var(--paper);border:2px solid var(--ink);border-radius:var(--r-lg);padding:28px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input,.field select{width:100%;font:inherit;padding:13px 14px;border:2px solid var(--line);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus{border-color:var(--ink);outline:none}
+.summary{background:var(--sky);border-radius:var(--r-sm);padding:12px 14px;margin-bottom:16px;font-weight:700}
+.privacy{font-size:.85rem;color:var(--ink-soft);margin:12px 0 0;text-align:center;max-width:none}
+.done{display:none;text-align:center;padding:20px 0}
+.done.show{display:block}
+
+footer{padding:40px 0;font-size:.92rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* sticky mobile cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;gap:10px;transform:translateY(110%);transition:transform .25s ease}
+.sticky.show{transform:none}
+.sticky .btn{flex:1}
+.sticky .call{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
+
+@media (max-width:900px){
+  section{padding:64px 0}
+  .hero .wrap,.benefit,.owner,.book{grid-template-columns:1fr;gap:32px}
+  .benefit.flip .media{order:0}
+  .steps,.reviews,.scan{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.strip .media:first-child{grid-column:1/-1}
+  .panel ul{columns:1}
+  .top nav .phone{display:none}
+  .hero-photo{display:none}
+  .seg{grid-template-columns:1fr 1fr}
+  .hero .wrap{display:flex;flex-direction:column;gap:28px}
+  .hero .wrap > div:first-child{display:contents}
+  .hero h1{order:1;margin-bottom:-12px}.hero .lede{order:2}.hero .calc{order:3}.hero .checks{order:4;margin-top:0}
+  .logo{font-size:1.15rem;white-space:nowrap}
+  .btn.small{white-space:nowrap;padding:10px 16px}
+  .hero{padding-top:36px}
+  .sticky{display:flex}
+  .compare th,.compare td{padding:12px 8px;font-size:.92rem}
+  .calc{box-shadow:6px 6px 0 var(--ink)}
+}
+</style>
+</head>
+<body>
+
+<div class="demo"><strong>Demo site</strong> made by Schedule Cheio. The business, photos and reviews on this page are examples.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span aria-hidden="true">★</span>Luana Clean Co.</a>
+    <nav>
+      <a class="phone" href="tel:+18135550142">(813) 555-0142</a>
+      <a class="btn small" href="#price">Get my price</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Come home to a house that's actually clean.</h1>
+      <p class="lede">Brazilian-style deep cleaning in Tampa. We move the furniture, clean what's underneath, and send the same trusted cleaner every visit.</p>
+      <ul class="checks">
+        <li>See your exact price in 30 seconds. No home visit.</li>
+        <li>Licensed and insured LLC, owner on every first clean.</li>
+        <li>Not happy? We come back within 24 hours and fix it, free.</li>
+      </ul>
+      <div class="hero-photo"><img src="img/kitchen.jpg" alt="Bright, freshly cleaned kitchen in a Tampa home" width="1200" height="800"></div>
+    </div>
+
+    <div class="calc" id="price">
+      <h2>Your price, right now</h2>
+      <p class="sub">Tell us about your home. The price updates as you go.</p>
+
+      <div class="row"><span class="lab" id="lb-bed">Bedrooms</span>
+        <div class="stepper" role="group" aria-labelledby="lb-bed">
+          <button type="button" data-k="bed" data-d="-1" aria-label="Fewer bedrooms">−</button>
+          <output id="bed" aria-live="polite">3</output>
+          <button type="button" data-k="bed" data-d="1" aria-label="More bedrooms">+</button>
+        </div>
+      </div>
+      <div class="row"><span class="lab" id="lb-bath">Bathrooms</span>
+        <div class="stepper" role="group" aria-labelledby="lb-bath">
+          <button type="button" data-k="bath" data-d="-1" aria-label="Fewer bathrooms">−</button>
+          <output id="bath" aria-live="polite">2</output>
+          <button type="button" data-k="bath" data-d="1" aria-label="More bathrooms">+</button>
+        </div>
+      </div>
+
+      <fieldset class="seg">
+        <legend>How often?</legend>
+        <span><input type="radio" name="freq" id="f1" value="weekly"><label for="f1">Weekly<small>save 20%</small></label></span>
+        <span><input type="radio" name="freq" id="f2" value="biweekly" checked><label for="f2">Every 2 wks<small>save 15%</small></label></span>
+        <span><input type="radio" name="freq" id="f3" value="monthly"><label for="f3">Monthly<small>save 10%</small></label></span>
+        <span><input type="radio" name="freq" id="f4" value="once"><label for="f4">One time<small>&nbsp;</small></label></span>
+      </fieldset>
+
+      <label class="toggle"><input type="checkbox" id="deep"><span>Start with a deep clean<small>Recommended if it's been over a month. Inside oven and fridge included.</small></span></label>
+
+      <div class="price">
+        <div><div class="num" id="total">$153</div></div>
+        <div class="per" id="per">per clean, every 2 weeks</div>
+      </div>
+      <a class="btn" href="#book" id="bookBtn">Book this clean</a>
+      <p class="proof-line"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by 37 Tampa families on Google</p>
+      <p class="note">Your price is confirmed by text before the first visit. No contract, cancel anytime.</p>
+    </div>
+  </div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <ul>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5l8-3z" fill="none" stroke="#0F2747" stroke-width="2"/><path d="M8 12l3 3 5-6" fill="none" stroke="#1E7A4F" stroke-width="2.4" stroke-linecap="round"/></svg>Licensed &amp; insured LLC</li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="#0F2747" stroke-width="2"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6" fill="none" stroke="#0F2747" stroke-width="2"/></svg>Same cleaner every visit</li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 1 3 6.2" fill="none" stroke="#0F2747" stroke-width="2" stroke-linecap="round"/><path d="M3 14l1-4 4 1" fill="none" stroke="#0F2747" stroke-width="2" stroke-linecap="round"/></svg>24-hour re-clean guarantee</li>
+      <li><span class="stars" aria-hidden="true">★★★★★</span>4.9 from 37 Google reviews</li>
+    </ul>
+  </div>
+</div>
+
+<section>
+  <div class="wrap center">
+    <h2>Booked in two minutes. Clean by the weekend.</h2>
+    <p>No home visit, no back and forth. Here's the whole process.</p>
+    <div class="steps">
+      <div class="step"><h3>Get your price</h3><p>Pick bedrooms, bathrooms and how often. The price you see is the price you pay.</p></div>
+      <div class="step"><h3>Choose your day</h3><p>Luana texts you within 15 minutes to confirm a day and how we get in.</p></div>
+      <div class="step"><h3>Come home to clean</h3><p>Same cleaner every time, so nothing gets missed and you never have to explain twice.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="benefit">
+      <div class="media"><img src="img/sofa.jpg" alt="Cleaner moving a sofa to clean the floor underneath" loading="lazy" width="1200" height="800"></div>
+      <div>
+        <h2>We clean where other cleaners don't look.</h2>
+        <p>Most cleanings stop at what you can see. Ours don't. We move the sofa, the bed and the dining chairs, and clean the floor and baseboards underneath, every single visit.</p>
+        <p class="proof">It's how we were taught to clean in Brazil, and it's the first thing new clients notice.</p>
+      </div>
+    </div>
+    <div class="benefit flip">
+      <div class="media"><img src="img/bathroom.jpg" alt="Spotless bathroom with clear glass shower door" loading="lazy" width="1200" height="800"></div>
+      <div>
+        <h2>Glass with no water spots. Grout you can see again.</h2>
+        <p>Bathrooms are where a quick clean shows. We descale the shower glass, scrub the grout lines and polish every fixture, then leave the towels folded the way you like them.</p>
+        <p class="proof">Tell us once how you like your home. It's written down for every visit after.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Everything you'd want to ask, answered upfront.</h2>
+    <div class="scan">
+      <div><b>Supplies included</b><span>We bring everything. Want eco products only? Just say so.</span></div>
+      <div><b>Pets welcome</b><span>Dogs and cats are fine. Pet hair gets extra attention.</span></div>
+      <div><b>You don't need to be home</b><span>Lockbox, garage code or a key. Most clients are at work.</span></div>
+      <div><b>No contract</b><span>Skip, move or cancel any visit with 24 hours' notice.</span></div>
+      <div><b>Text the owner</b><span>You talk to Luana directly, never a call center.</span></div>
+      <div><b>Pay after the clean</b><span>Card, Zelle or Venmo, once you've seen the result.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="midcta">
+  <div class="wrap">
+    <div>
+      <h2>See what your home would cost.</h2>
+      <p class="proof-line"><span class="stars" aria-hidden="true">★★★★★</span> 4.9/5 from 37 Tampa families · No home visit needed</p>
+    </div>
+    <a class="btn" href="#price">Get my price</a>
+  </div>
+</div>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>What's included in every clean</h2>
+    <p>No surprises. This is exactly what gets done, room by room.</p>
+    <div class="tabs" role="tablist" aria-label="Rooms">
+      <button role="tab" aria-selected="true" aria-controls="p-kit" id="t-kit">Kitchen</button>
+      <button role="tab" aria-selected="false" aria-controls="p-bath" id="t-bath" tabindex="-1">Bathrooms</button>
+      <button role="tab" aria-selected="false" aria-controls="p-liv" id="t-liv" tabindex="-1">Bedrooms &amp; living</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-kit" aria-labelledby="t-kit">
+      <ul>
+        <li>Countertops and backsplash wiped and sanitized</li>
+        <li>Sink scrubbed and faucet polished</li>
+        <li>Outside of fridge, oven, microwave and dishwasher</li>
+        <li>Inside of microwave</li>
+        <li>Cabinet fronts and handles</li>
+        <li>Stovetop degreased</li>
+        <li>Floors vacuumed and mopped, including under chairs</li>
+        <li class="deep">Inside oven and fridge</li>
+        <li class="deep">Inside cabinets, emptied and wiped</li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-bath" aria-labelledby="t-bath" hidden>
+      <ul>
+        <li>Shower, tub and glass descaled</li>
+        <li>Toilet cleaned inside, outside and behind</li>
+        <li>Sinks, counters and mirrors</li>
+        <li>Fixtures polished</li>
+        <li>Towels folded or replaced</li>
+        <li>Floors scrubbed by hand</li>
+        <li class="deep">Grout lines scrubbed</li>
+        <li class="deep">Inside drawers and vanity</li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-liv" aria-labelledby="t-liv" hidden>
+      <ul>
+        <li>Furniture moved, floors cleaned underneath</li>
+        <li>Dusting of all reachable surfaces</li>
+        <li>Beds made, linens changed if left out</li>
+        <li>Baseboards wiped</li>
+        <li>Mirrors and glass tables</li>
+        <li>Trash emptied</li>
+        <li class="deep">Ceiling fans and light fixtures</li>
+        <li class="deep">Window sills and tracks</li>
+      </ul>
+    </div>
+    <p class="legend"><b>Blue items</b> are part of the deep clean.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rating-head"><span class="big">4.9</span><span class="stars" aria-hidden="true">★★★★★</span><span>from 37 Google reviews by Tampa families</span></div>
+    <div class="reviews">
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>We've tried three cleaning services since moving to Brandon. <mark>Luana is the first one who actually cleaned under the beds.</mark> Same person every two weeks, and she remembers everything.</p>
+        <figcaption class="who"><span class="avatar">JM</span><span>Jessica Moore<small>Brandon, every 2 weeks</small></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>Got the price online, she texted me ten minutes later and came that Friday. <mark>The shower glass looks new.</mark> I didn't know that was possible.</p>
+        <figcaption class="who"><span class="avatar">DR</span><span>David Ramirez<small>South Tampa, monthly</small></span></figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <p>Two dogs, three kids. <mark>I come home on Thursdays and it smells like nobody lives here.</mark> Worth every dollar and easy to reschedule.</p>
+        <figcaption class="who"><span class="avatar">KB</span><span>Kelly Brooks<small>Riverview, weekly</small></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap owner">
+    <div class="media"><img src="img/owner.jpg" alt="Luana, owner of Luana Clean Co., holding her cleaning caddy" loading="lazy" width="960" height="1200"></div>
+    <div>
+      <h2>Hi, I'm Luana.</h2>
+      <blockquote>"I clean your home the way my mother taught me in Brazil: nothing gets skipped because nobody's looking."</blockquote>
+      <p>I started Luana Clean Co. in Tampa in 2021. I'm at every first clean myself, and I keep a small team so each client always gets the same cleaner. If something isn't right, you text me, not a manager.</p>
+      <p class="sig">Luana Ribeiro, owner</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why Tampa families switch to us</h2>
+    <div style="overflow-x:auto">
+    <table class="compare">
+      <thead><tr><th scope="col"></th><th scope="col" class="us">Luana Clean Co.</th><th scope="col">Big franchise</th><th scope="col">Cleaner from an app</th></tr></thead>
+      <tbody>
+        <tr><td>Same cleaner every visit</td><td class="us yes">Yes</td><td class="meh">Not guaranteed</td><td class="meh">Not guaranteed</td></tr>
+        <tr><td>Moves furniture to clean underneath</td><td class="us yes">Every visit</td><td class="meh">Extra charge</td><td class="meh">Varies</td></tr>
+        <tr><td>Exact price before booking</td><td class="us yes">Yes, online</td><td class="meh">After a call</td><td class="meh">After a quote</td></tr>
+        <tr><td>Licensed and insured</td><td class="us yes">Yes</td><td class="yes">Yes</td><td class="meh">Not always</td></tr>
+        <tr><td>Text the owner directly</td><td class="us yes">Yes</td><td class="no">No</td><td class="no">No</td></tr>
+        <tr><td>Contract required</td><td class="us yes">Never</td><td class="meh">Sometimes</td><td class="yes">No</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2 class="center">Questions people ask before booking</h2>
+    <div class="faq">
+      <details><summary>Do I need to be home?</summary><p>No. Most clients leave a key, a lockbox or a garage code. Luana confirms how we get in by text before the first visit.</p></details>
+      <details><summary>Is the price really the price?</summary><p>Yes. The calculator uses the same rates we charge. The only change is if your home is very different from what you entered, and we'd tell you before starting, never after.</p></details>
+      <details><summary>What if I'm not happy with something?</summary><p>Text us within 24 hours and we come back to fix it at no cost. No forms, no arguing.</p></details>
+      <details><summary>Are you insured?</summary><p>Yes. Luana Clean Co. is a registered Florida LLC with general liability insurance. We'll send the certificate if you'd like to see it.</p></details>
+      <details><summary>What if something gets broken?</summary><p>It's rare, but if it happens we tell you the same day and our insurance covers it.</p></details>
+      <details><summary>Can I skip or reschedule?</summary><p>Anytime, with 24 hours' notice. There's no contract and no cancellation fee.</p></details>
+      <details><summary>Which areas do you cover?</summary><p>Tampa, Brandon, Riverview, Valrico, Seffner and Wesley Chapel.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="strip">
+      <div class="media"><img src="img/kitchen.jpg" alt="Clean kitchen countertops in morning light" loading="lazy" width="1200" height="800"></div>
+      <div class="media"><img src="img/bathroom.jpg" alt="Clean bathroom with folded towels" loading="lazy" width="1200" height="800"></div>
+      <div class="media"><img src="img/sofa.jpg" alt="Floor under the sofa after cleaning" loading="lazy" width="1200" height="800"></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="book">
+  <div class="wrap book">
+    <div>
+      <h2>Lock in your price.</h2>
+      <p>Send this and Luana will text you within 15 minutes, 8am to 7pm, to confirm your day. Nothing is charged until after your first clean.</p>
+      <ul class="checks">
+        <li>No contract, cancel anytime</li>
+        <li>Same cleaner every visit</li>
+        <li>24-hour re-clean guarantee</li>
+      </ul>
+    </div>
+    <form class="req" id="req" novalidate>
+      <div class="summary" id="sum">3 bed · 2 bath · every 2 weeks · $155 per clean</div>
+      <div class="field"><label for="n">First name</label><input id="n" name="name" autocomplete="given-name" required></div>
+      <div class="field"><label for="ph">Mobile number</label><input id="ph" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="field"><label for="z">ZIP code</label><input id="z" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" required></div>
+      <button class="btn" type="submit" style="width:100%">Lock in my price</button>
+      <p class="privacy">🔒 We only use your number to schedule your clean. No spam, ever.</p>
+      <div class="done" id="done" role="status"><h3>Got it. Luana will text you shortly.</h3><p>Check your messages for a text from (813) 555-0142.</p></div>
+    </form>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Your weekends are for living, not scrubbing.</h2>
+    <p style="margin-inline:auto">Let us handle the house. You'll see the difference the first time you walk in.</p>
+    <a class="btn" href="#price">Get my price</a>
+    <div><span class="guarantee"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9.5-8 11-4.5-1.5-8-6-8-11V5l8-3z" fill="none" stroke="#0F2747" stroke-width="2"/></svg>Not happy? We re-clean within 24 hours, free.</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Luana Clean Co. LLC · House cleaning in Tampa, Brandon, Riverview and Wesley Chapel</span>
+    <span><a href="tel:+18135550142">(813) 555-0142</a></span>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn" href="#price">Get my price in 30 sec</a>
+  <a class="call" href="tel:+18135550142" aria-label="Call Luana Clean Co."><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="#0F2747"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var s={bed:3,bath:2}, lim={bed:[1,6],bath:[1,5]};
+  var disc={weekly:.20,biweekly:.15,monthly:.10,once:0};
+  var label={weekly:"per clean, every week",biweekly:"per clean, every 2 weeks",monthly:"per clean, once a month",once:"for a one-time clean"};
+  var short={weekly:"weekly",biweekly:"every 2 weeks",monthly:"monthly",once:"one time"};
+  function freq(){return document.querySelector('input[name=freq]:checked').value}
+  function calc(){
+    var base=60+s.bed*22+s.bath*28;
+    var f=freq(), price=Math.round(base*(1-disc[f]));
+    var deep=document.getElementById('deep').checked;
+    document.getElementById('bed').textContent=s.bed;
+    document.getElementById('bath').textContent=s.bath;
+    document.getElementById('total').textContent='$'+price;
+    var per=label[f];
+    if(deep && f!=='once'){per+=' · first deep clean $'+Math.round(base*1.6)}
+    if(deep && f==='once'){document.getElementById('total').textContent='$'+Math.round(base*1.6);per='for a one-time deep clean'}
+    document.getElementById('per').textContent=per;
+    document.getElementById('sum').textContent=s.bed+' bed · '+s.bath+' bath · '+short[f]+' · '+document.getElementById('total').textContent+(f==='once'?'':' per clean')+(deep?' · deep clean first':'');
+  }
+  document.querySelectorAll('.stepper button').forEach(function(b){
+    b.addEventListener('click',function(){var k=b.dataset.k,v=s[k]+(+b.dataset.d);if(v>=lim[k][0]&&v<=lim[k][1]){s[k]=v;calc()}});
+  });
+  document.querySelectorAll('input[name=freq],#deep').forEach(function(i){i.addEventListener('change',calc)});
+  calc();
+
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});t.focus()}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')sel(tabs[(i+1)%tabs.length]);if(e.key==='ArrowLeft')sel(tabs[(i-1+tabs.length)%tabs.length])})});
+
+  // sticky cta after first screen, hidden when another CTA is visible
+  var sticky=document.getElementById('sticky'), visible=0;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){visible+=e.isIntersecting?1:-1;if(visible<0)visible=0});update()});
+  document.querySelectorAll('#price,.midcta,#book,.final').forEach(function(el){io.observe(el)});
+  function update(){sticky.classList.toggle('show',window.scrollY>window.innerHeight*.8&&visible===0)}
+  window.addEventListener('scroll',update,{passive:true});
+
+  // demo form
+  document.getElementById('req').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target;
+    if(!f.name.value||!f.phone.value||!f.zip.value){(f.name.value?(f.phone.value?f.zip:f.phone):f.name).focus();return}
+    [].slice.call(f.querySelectorAll('.field,.btn,.summary,.privacy')).forEach(function(el){el.style.display='none'});
+    document.getElementById('done').classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
