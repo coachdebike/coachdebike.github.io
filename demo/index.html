@@ -111,6 +111,14 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .hero-reviews blockquote{margin:0;font-weight:700;line-height:1.35}
 .hero-reviews figcaption{font-size:.85rem;color:var(--ink-soft)}
 
+
+.terms{padding:48px 0;border-top:1px solid var(--line)}
+#terms,#price,#book{scroll-margin-top:84px}
+.terms h2{font-size:1.35rem}
+.terms p{font-size:.95rem;color:var(--ink-soft);max-width:75ch}
+.terms:target{background:#FFF8E1}
+.calc .note a{color:var(--pool);font-weight:700}
+
 /* proof bar */
 .bar{border-block:1px solid var(--line);background:var(--paper);padding:18px 0}
 .bar ul{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -337,7 +345,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       </div>
       <a class="btn" href="#book" id="bookBtn">Book this clean</a>
       <p class="proof-line"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by 37 Tampa families on Google</p>
-      <p class="note">Your price is confirmed by text before the first visit. No contract, cancel anytime.</p>
+      <p class="note">Your price is confirmed by text before the first visit. No contract. <a href="#terms">See pricing terms</a></p>
     </div></div>
   </div>
 </section>
@@ -395,7 +403,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div><b>You don't need to be home</b><span>Lockbox, garage code or a key. Most clients are at work.</span></div>
       <div><b>No contract</b><span>Skip, move or cancel any visit with 24 hours' notice.</span></div>
       <div><b>Text the owner</b><span>You talk to Luana directly, never a call center.</span></div>
-      <div><b>Pay after the clean</b><span>Card, Zelle or Venmo, once you've seen the result.</span></div>
+      <div><b>Simple payment</b><span>A small deposit holds your date. The rest is paid after the clean, by card, Zelle or Venmo.</span></div>
     </div>
   </div>
 </section>
@@ -543,9 +551,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap book">
     <div>
       <h2>Lock in your price.</h2>
-      <p>Send this and Luana will text you within 15 minutes, 8am to 7pm, to confirm your day. Nothing is charged until after your first clean.</p>
+      <p>Send this and Luana will text you within 15 minutes, 8am to 7pm, to confirm your day. A small scheduling deposit holds your date, and the rest is paid after the clean.</p>
       <ul class="checks">
-        <li>No contract, cancel anytime</li>
+        <li>No contract</li>
         <li>Same cleaner every visit</li>
         <li>24-hour re-clean guarantee</li>
       </ul>
@@ -559,6 +567,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <p class="privacy">🔒 We only use your number to schedule your clean. No spam, ever.</p>
       <div class="done" id="done" role="status"><h3>Got it. Luana will text you shortly.</h3><p>Check your messages for a text from (813) 555-0142.</p></div>
     </form>
+  </div>
+</section>
+
+<section class="terms" id="terms">
+  <div class="wrap">
+    <h2>Pricing terms</h2>
+    <p>Rates are subject to on-site verification of the home's condition upon arrival. If conditions require a scope adjustment, an updated quote will be provided for your approval before work begins. If service is canceled by the owner after the crew has arrived at the property, a $100 fee will be applied and the remaining balance of the scheduling deposit will be refunded.</p>
+    <p><a href="#price">Back to the price calculator</a></p>
   </div>
 </section>
 
