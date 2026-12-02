@@ -119,6 +119,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .terms:target{background:#FFF8E1}
 .calc .note a{color:var(--pool);font-weight:700}
 
+.deposit{margin:-4px 0 14px;font-size:.95rem;color:var(--ink-soft)}.deposit b{color:var(--ink)}
 /* proof bar */
 .bar{border-block:1px solid var(--line);background:var(--paper);padding:18px 0}
 .bar ul{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -343,6 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div><div class="num" id="total">$0</div></div>
         <div class="per" id="per"></div>
       </div>
+      <p class="deposit" id="deposit"></p>
       <a class="btn" href="#book" id="bookBtn">Book this clean</a>
       <p class="proof-line"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.9/5 by 37 Tampa families on Google</p>
       <p class="note">Your price is confirmed by text before the first visit. No contract. <a href="#terms">See pricing terms</a></p>
@@ -403,7 +405,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div><b>You don't need to be home</b><span>Lockbox, garage code or a key. Most clients are at work.</span></div>
       <div><b>No contract</b><span>Skip, move or cancel any visit with 24 hours' notice.</span></div>
       <div><b>Text the owner</b><span>You talk to Luana directly, never a call center.</span></div>
-      <div><b>Simple payment</b><span>A small deposit holds your date. The rest is paid after the clean, by card, Zelle or Venmo.</span></div>
+      <div><b>Simple payment</b><span>A deposit holds your date. The rest is paid after the clean, by card, Zelle or Venmo.</span></div>
     </div>
   </div>
 </section>
@@ -551,7 +553,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap book">
     <div>
       <h2>Lock in your price.</h2>
-      <p>Send this and Luana will text you within 15 minutes, 8am to 7pm, to confirm your day. A small scheduling deposit holds your date, and the rest is paid after the clean.</p>
+      <p>Send this and Luana will text you within 15 minutes, 8am to 7pm, to confirm your day. The deposit shown with your price holds your date, and the rest is paid after the clean.</p>
       <ul class="checks">
         <li>No contract</li>
         <li>Same cleaner every visit</li>
@@ -632,8 +634,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     var price=Math.round(p/5)*5+fee;
     ['bed','bath','ppl'].forEach(function(k){document.getElementById(k).textContent=s[k]});
     document.getElementById('total').textContent='$'+price.toLocaleString('en-US');
+    var dep = price<=400?200 : price<=700?300 : price<=1000?400 : Math.round(price*0.4);
+    dep=Math.min(dep,price);
+    document.getElementById('deposit').innerHTML='<b>$'+dep.toLocaleString('en-US')+' deposit</b> holds your date. The rest is paid after the clean.';
     document.getElementById('per').textContent= type==='surface' ? flabel[f] : 'for a one-time '+(type==='deep'?'deep clean':'post-construction clean');
-    document.getElementById('sum').textContent=tname[type]+' · '+s.bed+' bed · '+s.bath+' bath · '+sq.toLocaleString('en-US')+' sq ft · '+(type==='surface'?fshort[f]+' · ':'')+'$'+price.toLocaleString('en-US')+(type==='surface'&&f!=='once'?' per clean':'');
+    document.getElementById('sum').textContent=tname[type]+' · '+s.bed+' bed · '+s.bath+' bath · '+sq.toLocaleString('en-US')+' sq ft · '+(type==='surface'?fshort[f]+' · ':'')+'$'+price.toLocaleString('en-US')+(type==='surface'&&f!=='once'?' per clean':'')+' · $'+dep.toLocaleString('en-US')+' deposit';
   }
   document.querySelectorAll('.stepper button').forEach(function(b){
     b.addEventListener('click',function(){var k=b.dataset.k,v=s[k]+(+b.dataset.d);if(v>=lim[k][0]&&v<=lim[k][1]){s[k]=v;calc()}});
