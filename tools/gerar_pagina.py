@@ -117,7 +117,7 @@ def build(d):
 <header class="hero"><div class="wrap">
 <div class="brand"><span>✦</span>Schedule Cheio</div>{exemplo}
 <h1>{esc(nome)}, aqui está o seu plano para ter clientes americanos diretos em {esc(cidade)}.</h1>
-<p class="lede">Sem pagar por lead, sem comprar agenda e sem depender de empresa. São três partes: quem está pegando os clientes da sua cidade hoje, as mensagens prontas em inglês para fechar, e os 3 primeiros passos.</p>
+<p class="lede">Sem pagar por lead, sem comprar agenda e sem depender de empresa. São quatro partes: quem está pegando os clientes da sua cidade hoje, as mensagens prontas em inglês para fechar, como não perder ligação de cliente e os 3 primeiros passos.</p>
 </div></header>
 
 <section><div class="wrap">
@@ -135,7 +135,15 @@ def build(d):
 </div></section>
 
 <section><div class="wrap">
-<h2>3. Os 3 primeiros passos</h2>
+<h2>3. Como não perder nenhuma ligação</h2>
+<p>Quem liga pedindo orçamento e cai na caixa postal costuma ligar para a próxima da lista. Você não precisa atender no meio de uma casa; precisa que a pessoa espere o seu retorno.</p>
+<div class='msg'><h3>Mensagem da sua caixa postal</h3><p class='why'>Grave com a sua voz. Ela diz por que você não atendeu e pede o que você precisa para retornar.</p><div class='box'><div class='t'>Hi, you've reached {{seu nome}} from {{sua empresa}}. I'm probably cleaning a home right now, so I can't pick up. Please leave your name, your zip code and the best time to call you back, and I'll return your call today. You can also text this number. Thank you!</div><button class='copy' type='button'>Copiar</button></div></div>
+<div class='msg'><h3>SMS logo depois de uma ligação perdida</h3><p class='why'>Mande assim que sair da casa. Muita gente prefere responder por texto.</p><div class='box'><div class='t'>Hi! This is {{seu nome}} from {{sua empresa}}. Sorry I missed your call, I was in the middle of a cleaning. How can I help? If you need a quote, just send me your zip code and the size of your home.</div><button class='copy' type='button'>Copiar</button></div></div>
+<p class="tip">Dica: coloque o seu horário de atendimento no perfil do Google. Quem liga fora do horário já sabe que você retorna depois.</p>
+</div></section>
+
+<section class="tint"><div class="wrap">
+<h2>4. Os 3 primeiros passos</h2>
 <ol class="steps">
 <li><b>Crie (ou arrume) o seu perfil no Google Maps</b>Em google.com/business, cadastre como "House cleaning service", escolha "atendo na casa do cliente" para esconder seu endereço e marque as cidades que você atende. O Google costuma pedir uma verificação por vídeo; faça com calma, mostrando seu material de trabalho.</li>
 <li><b>Consiga as 5 primeiras avaliações esta semana</b>Mande a mensagem de avaliação (a 5ª acima) para <i>todos</i> os seus clientes atuais. Cinco avaliações já tiram você do zero, e a família americana confia mais em quem tem avaliação.</li>
@@ -154,7 +162,7 @@ def build(d):
 <p><b>Garantia:</b> site no ar em 72h, ou devolvemos o primeiro pagamento.</p>
 <a class="btn" href="{MESSENGER}" target="_blank" rel="noopener">Quero que façam por mim</a>
 </div></section>
-<footer><div class="wrap">Schedule Cheio · Ajudamos faxineiras brasileiras nos EUA a ter clientes próprios.</div></footer>
+<footer><div class="wrap">Schedule Cheio · Ajudamos brasileiras que trabalham com limpeza nos EUA a ter clientes próprios.</div></footer>
 <script>{JS}</script></body></html>"""
 
 if __name__ == "__main__":
