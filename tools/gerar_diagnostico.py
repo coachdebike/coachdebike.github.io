@@ -30,6 +30,15 @@ ul.inc{padding-left:20px;margin:10px 0 0}ul.inc li::marker{color:var(--cta)}
 .btn{display:inline-flex;background:var(--cta);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:16px 30px;box-shadow:0 10px 24px rgba(47,125,109,.28)}
 .btn:hover{background:var(--ctad)}
 .src{font-size:.85rem;color:var(--soft)}
+
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.vis figure{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(38,60,63,.07)}
+.vis img{width:100%;display:block}
+.vis figcaption{padding:10px 14px;font-weight:800;font-size:.95rem}
+.vis .antes figcaption{color:#9A5B4B}.vis .depois figcaption{color:var(--cta)}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin-top:10px}
+.proof img{width:100%;border-radius:14px;box-shadow:0 6px 20px rgba(38,60,63,.07)}
+@media(max-width:700px){.vis,.proof{grid-template-columns:1fr}}
 footer{padding:26px 0;color:var(--soft);font-size:.9rem;border-top:1px solid var(--line)}
 @media(max-width:700px){.plans{grid-template-columns:1fr}iframe{height:1250px}}
 """
@@ -41,6 +50,7 @@ def build(c):
     for i, f in enumerate(c["achados"], 1):
         q = f'<blockquote>"{esc(f["citacao"])}"<br><span class="src">— avaliação no Google</span></blockquote>' if f.get("citacao") else ""
         finds += f'<div class="find"><h3><span class="n">{i}</span>{esc(f["titulo"])}</h3><p>{esc(f["texto"])}</p>{q}<div class="fix"><b>O ajuste:</b> {esc(f["ajuste"])}</div></div>'
+    rev = f'<img src="../img/{c["img"]}_review.jpg" alt="Avaliação real no Google (nome ocultado)">' if c.get("review_img") else ""
     calc = "../../calc/?name=" + urllib.parse.quote(c["empresa"])
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>{esc(c['empresa'])}: o que os seus clientes dizem e o seu site ainda não mostra</title>
@@ -52,8 +62,15 @@ def build(c):
 <p class="lede">Lemos as avaliações mais recentes da {esc(c['empresa'])} no Google e comparamos com o seu site. Encontramos 3 ajustes simples, sem refazer nada, que transformam mais visitas em agendamentos.</p>
 <span class="stat"><span class="stars">★</span> {esc(c['nota'])} · {esc(c['avaliacoes'])} avaliações no Google</span>
 </div></header>
-<section><div class="wrap"><h2>3 ajustes, com as palavras dos seus clientes</h2>{finds}</div></section>
-<section class="tint"><div class="wrap">
+<section><div class="wrap"><h2>Como está e como pode ficar</h2>
+<p>À esquerda, o topo do seu site hoje. À direita, o mesmo espaço com os ajustes: a sua nota do Google, as palavras dos seus clientes e o preço a um clique.</p>
+<div class="vis"><figure class="antes"><img src="../img/{c["img"]}_antes.jpg" alt="Topo do site hoje"><figcaption>Hoje</figcaption></figure><figure class="depois"><img src="../img/{c["img"]}_depois.jpg" alt="Topo do site com os ajustes"><figcaption>Com os ajustes</figcaption></figure></div>
+<h2 style="margin-top:40px">O que o Google já mostra sobre você</h2>
+<p>Este é o seu perfil no Google Maps hoje. Os temas destacados são calculados pelo próprio Google a partir das suas avaliações, e quase nada disso aparece no seu site.</p>
+<div class="proof"><img src="../img/{c["img"]}_google.jpg" alt="Avaliações no Google">{rev}</div>
+</div></section>
+<section class="tint"><div class="wrap"><h2>3 ajustes, com as palavras dos seus clientes</h2>{finds}</div></section>
+<section><div class="wrap">
 <h2>Ajuste mais importante, já pronto: preço na hora</h2>
 <p>O cliente americano quer saber o preço antes de ligar. Esta é a calculadora que entra no seu site atual, com o nome da sua empresa. Mexa nela abaixo. Os valores aqui são de exemplo; no seu site, colocamos a sua tabela.</p>
 <iframe src="{calc}" title="Calculadora de preço {esc(c['empresa'])}" loading="lazy"></iframe>

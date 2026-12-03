@@ -25,7 +25,9 @@
     "citacao": "",
     "ajuste": "endereço próprio (ex.: ladiescleaningma.com) e remoção da faixa."
    }
-  ]
+  ],
+  "img": "ladies",
+  "review_img": true
  },
  {
   "slug": "brazil-style-q9m",
@@ -53,7 +55,9 @@
     "citacao": "thorough, efficient, and extremely accommodating of my schedule",
     "ajuste": "trocar a manchete por uma frase com as palavras dos seus clientes, com a nota 5.0 logo abaixo."
    }
-  ]
+  ],
+  "img": "brazil",
+  "review_img": false
  },
  {
   "slug": "carvalhos-x4p",
@@ -81,7 +85,9 @@
     "citacao": "",
     "ajuste": "a calculadora abaixo, com a sua tabela, inclusive para limpeza de mudança (move-in/move-out)."
    }
-  ]
+  ],
+  "img": "carv",
+  "review_img": true
  },
  {
   "slug": "suelens-r3v",
@@ -109,6 +115,8 @@
     "citacao": "",
     "ajuste": "a calculadora abaixo, ligada ao seu formulário, para o cliente ver o preço e já pedir a data."
    }
-  ]
+  ],
+  "img": "suelen",
+  "review_img": false
  }
 ]
