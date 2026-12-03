@@ -1,26 +1,114 @@
 [
-{"slug":"ladies-cleaning-7k2","empresa":"Ladies Cleaning","dono":"Euzi","nota":"5.0","avaliacoes":"92","data":"dezembro de 2026",
- "achados":[
-  {"titulo":"92 avaliações 5 estrelas no Google, e nenhuma no seu site","texto":"Quem chega ao seu site não vê o que os seus clientes já disseram. Essa é a sua maior prova, e ela está escondida no Google.","citacao":"Professional, kind, attentive to detail. My home sparkles when they are finished!","ajuste":"colocar a nota 5.0 com as 92 avaliações no topo e 3 depoimentos curtos logo abaixo do botão."},
-  {"titulo":"Clientes elogiam o preço sob medida, mas o site não mostra preço nenhum","texto":"Vários clientes destacam o preço justo e a facilidade de agendar. No site, o único caminho é pedir orçamento e esperar.","citacao":"Excellent pricing (and customized to the size of your space and add-on cleaning needs).","ajuste":"a calculadora abaixo, com a sua tabela, para o cliente ver o preço na hora."},
-  {"titulo":"O site mostra \"This website was built on Wix\" e um endereço wixsite.com","texto":"Para o cliente americano, essa faixa e o endereço gratuito passam a impressão de negócio pequeno ou provisório, o contrário das suas avaliações.","citacao":"","ajuste":"endereço próprio (ex.: ladiescleaningma.com) e remoção da faixa."}
- ]},
-{"slug":"brazil-style-q9m","empresa":"Brazil Style Cleaning","dono":"Viviane","nota":"5.0","avaliacoes":"88","data":"dezembro de 2026",
- "achados":[
-  {"titulo":"Para saber o preço, o cliente precisa ligar","texto":"O site pede \"Call now for a free estimate\". Muita gente procura faxina à noite, quando não pode ligar, e vai para quem mostra o preço.","citacao":"Very good price for the service too.","ajuste":"a calculadora abaixo, com a sua tabela, para o cliente ver o preço e pedir o agendamento a qualquer hora."},
-  {"titulo":"Muitos clientes começam com uma limpeza profunda e viram fixos","texto":"Várias avaliações contam a mesma história: a primeira limpeza foi a profunda e depois viraram clientes quinzenais. O site não apresenta esse caminho.","citacao":"I had them come for a deep clean... I plan to have them back for a bi-weekly cleaning!","ajuste":"um pacote claro \"deep clean + quinzenal\" na calculadora e na página, para o cliente já entrar como fixo."},
-  {"titulo":"A manchete não diz o que os clientes mais elogiam","texto":"O topo do site fala em \"excelência\" de forma genérica. Os seus clientes falam de algo específico: capricho e flexibilidade de horário.","citacao":"thorough, efficient, and extremely accommodating of my schedule","ajuste":"trocar a manchete por uma frase com as palavras dos seus clientes, com a nota 5.0 logo abaixo."}
- ]},
-{"slug":"carvalhos-x4p","empresa":"Carvalho's Cleaning","dono":"Equipe Carvalho's","nota":"4.9","avaliacoes":"281","data":"dezembro de 2026",
- "achados":[
-  {"titulo":"Os contadores da página inicial mostram \"0\"","texto":"Logo abaixo da foto principal, o site mostra \"Happy Customers 0\", \"Clean Homes 0\" e \"Clean Offices 0\". Conferimos com a página parada por vários segundos e os números não mudam. Para quem chega, parece que a empresa não tem nenhum cliente, quando vocês têm 281 avaliações.","citacao":"","ajuste":"corrigir os contadores ou trocá-los pela nota 4.9 com as 281 avaliações do Google. É a correção mais urgente."},
-  {"titulo":"Clientes elogiam a pontualidade e a confiança, e o topo do site não diz isso","texto":"As avaliações repetem pontualidade, confiabilidade e capricho na limpeza de mudança. O topo do site fala em \"impeccable cleaning\" de forma genérica.","citacao":"Great communication, on time and spotless cleaning!","ajuste":"usar essas palavras na manchete e colocar 3 depoimentos curtos no topo."},
-  {"titulo":"Para saber o preço, o cliente precisa pedir orçamento","texto":"O site oferece \"Free Estimate\", mas não mostra nenhum valor. Quem compara empresas à noite costuma escolher quem já mostra o preço.","citacao":"","ajuste":"a calculadora abaixo, com a sua tabela, inclusive para limpeza de mudança (move-in/move-out)."}
- ]},
-{"slug":"suelens-r3v","empresa":"Suelen's Cleaning Services","dono":"Suelen","nota":"5.0","avaliacoes":"71","data":"dezembro de 2026",
- "achados":[
-  {"titulo":"Clientes ficam com você por anos, e o site não usa isso","texto":"Várias avaliações começam com \"uso há anos\". É a prova mais forte que uma empresa de limpeza pode ter, e ela não aparece no topo do site.","citacao":"I've been using Suelen's service for years. Always thorough and professional.","ajuste":"destacar no topo: clientes fiéis há anos, a mesma equipe e a nota 5.0 no Google."},
-  {"titulo":"A nota 5.0 do Google não aparece no site","texto":"O site tem uma página de depoimentos, mas não mostra a nota nem o número de avaliações do Google, que é o que o cliente americano confere primeiro.","citacao":"Reliable, thorough and trustworthy, highly recommend","ajuste":"colocar \"5.0 com 71 avaliações no Google\" logo abaixo do botão principal."},
-  {"titulo":"O cliente não consegue ver o preço antes de agendar","texto":"O formulário de agendamento é bom, mas o cliente precisa preencher tudo sem saber quanto vai pagar.","citacao":"","ajuste":"a calculadora abaixo, ligada ao seu formulário, para o cliente ver o preço e já pedir a data."}
- ]}
+ {
+  "slug": "ladies-cleaning-7k2",
+  "empresa": "Ladies Cleaning",
+  "dono": "Euzi",
+  "nota": "5.0",
+  "avaliacoes": "92",
+  "data": "dezembro de 2026",
+  "achados": [
+   {
+    "titulo": "92 avaliações 5 estrelas no Google, e nenhuma no seu site",
+    "texto": "Quem chega ao seu site não vê o que os seus clientes já disseram. Essa é a sua maior prova, e ela está escondida no Google.",
+    "citacao": "Professional, kind, attentive to detail. My home sparkles when they are finished!",
+    "ajuste": "colocar a nota 5.0 com as 92 avaliações no topo e 3 depoimentos curtos logo abaixo do botão."
+   },
+   {
+    "titulo": "Clientes elogiam o preço sob medida, mas o site não mostra preço nenhum",
+    "texto": "Vários clientes destacam o preço justo e a facilidade de agendar. No site, o único caminho é pedir orçamento e esperar.",
+    "citacao": "Excellent pricing (and customized to the size of your space and add-on cleaning needs).",
+    "ajuste": "a calculadora abaixo, com a sua tabela, para o cliente ver o preço na hora."
+   },
+   {
+    "titulo": "O site mostra \"This website was built on Wix\" e um endereço wixsite.com",
+    "texto": "Para o cliente americano, essa faixa e o endereço gratuito passam a impressão de negócio pequeno ou provisório, o contrário das suas avaliações.",
+    "citacao": "",
+    "ajuste": "endereço próprio (ex.: ladiescleaningma.com) e remoção da faixa."
+   }
+  ]
+ },
+ {
+  "slug": "brazil-style-q9m",
+  "empresa": "Brazil Style Cleaning",
+  "dono": "Viviane",
+  "nota": "5.0",
+  "avaliacoes": "88",
+  "data": "dezembro de 2026",
+  "achados": [
+   {
+    "titulo": "Para saber o preço, o cliente precisa ligar",
+    "texto": "O site pede \"Call now for a free estimate\". Muita gente procura faxina à noite, quando não pode ligar, e vai para quem mostra o preço.",
+    "citacao": "Very good price for the service too.",
+    "ajuste": "a calculadora abaixo, com a sua tabela, para o cliente ver o preço e pedir o agendamento a qualquer hora."
+   },
+   {
+    "titulo": "Muitos clientes começam com uma limpeza profunda e viram fixos",
+    "texto": "Várias avaliações contam a mesma história: a primeira limpeza foi a profunda e depois viraram clientes quinzenais. O site não apresenta esse caminho.",
+    "citacao": "I had them come for a deep clean... I plan to have them back for a bi-weekly cleaning!",
+    "ajuste": "um pacote claro \"deep clean + quinzenal\" na calculadora e na página, para o cliente já entrar como fixo."
+   },
+   {
+    "titulo": "A manchete não diz o que os clientes mais elogiam",
+    "texto": "O topo do site fala em \"excelência\" de forma genérica. Os seus clientes falam de algo específico: capricho e flexibilidade de horário.",
+    "citacao": "thorough, efficient, and extremely accommodating of my schedule",
+    "ajuste": "trocar a manchete por uma frase com as palavras dos seus clientes, com a nota 5.0 logo abaixo."
+   }
+  ]
+ },
+ {
+  "slug": "carvalhos-x4p",
+  "empresa": "Carvalho's Cleaning",
+  "dono": "Equipe Carvalho's",
+  "nota": "4.9",
+  "avaliacoes": "281",
+  "data": "dezembro de 2026",
+  "achados": [
+   {
+    "titulo": "281 avaliações no Google, e a página inicial não mostra nenhuma",
+    "texto": "A página inicial tem bons números (3.528 clientes atendidos), mas não mostra a nota 4.9 do Google nem um único depoimento. É a primeira coisa que o cliente americano procura antes de ligar.",
+    "citacao": "They are reliable and do an excellent job. We highly recommend them!",
+    "ajuste": "colocar a nota 4.9 com as 281 avaliações e 3 depoimentos curtos logo abaixo da foto principal."
+   },
+   {
+    "titulo": "Clientes elogiam a pontualidade e a confiança, e o topo do site não diz isso",
+    "texto": "As avaliações repetem pontualidade, confiabilidade e capricho na limpeza de mudança. O topo do site fala em \"impeccable cleaning\" de forma genérica.",
+    "citacao": "Great communication, on time and spotless cleaning!",
+    "ajuste": "usar essas palavras na manchete e colocar 3 depoimentos curtos no topo."
+   },
+   {
+    "titulo": "Para saber o preço, o cliente precisa pedir orçamento",
+    "texto": "O site oferece \"Free Estimate\", mas não mostra nenhum valor. Quem compara empresas à noite costuma escolher quem já mostra o preço.",
+    "citacao": "",
+    "ajuste": "a calculadora abaixo, com a sua tabela, inclusive para limpeza de mudança (move-in/move-out)."
+   }
+  ]
+ },
+ {
+  "slug": "suelens-r3v",
+  "empresa": "Suelen's Cleaning Services",
+  "dono": "Suelen",
+  "nota": "5.0",
+  "avaliacoes": "71",
+  "data": "dezembro de 2026",
+  "achados": [
+   {
+    "titulo": "Clientes ficam com você por anos, e o site não usa isso",
+    "texto": "Várias avaliações começam com \"uso há anos\". É a prova mais forte que uma empresa de limpeza pode ter, e ela não aparece no topo do site.",
+    "citacao": "I've been using Suelen's service for years. Always thorough and professional.",
+    "ajuste": "destacar no topo: clientes fiéis há anos, a mesma equipe e a nota 5.0 no Google."
+   },
+   {
+    "titulo": "A nota 5.0 do Google não aparece no site",
+    "texto": "O site tem uma página de depoimentos, mas não mostra a nota nem o número de avaliações do Google, que é o que o cliente americano confere primeiro.",
+    "citacao": "Reliable, thorough and trustworthy, highly recommend",
+    "ajuste": "colocar \"5.0 com 71 avaliações no Google\" logo abaixo do botão principal."
+   },
+   {
+    "titulo": "O cliente não consegue ver o preço antes de agendar",
+    "texto": "O formulário de agendamento é bom, mas o cliente precisa preencher tudo sem saber quanto vai pagar.",
+    "citacao": "",
+    "ajuste": "a calculadora abaixo, ligada ao seu formulário, para o cliente ver o preço e já pedir a data."
+   }
+  ]
+ }
 ]
