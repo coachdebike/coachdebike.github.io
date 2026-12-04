@@ -158,7 +158,7 @@ def build(d):
 <a class="demo" href="https://coachdebike.github.io/demo/" target="_blank" rel="noopener">Veja um exemplo de site que fazemos</a>
 <div class="plans">
 <div class="plan"><div class="p">$297 <small>+ $29/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Sem fidelidade</li></ul></div>
-<div class="plan"><div class="p">$0 <small>de entrada + $89/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Mensalidade paga no início do mês</li></ul></div>
+<div class="plan"><div class="p">$0 <small>de entrada + $89/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Mensalidade paga no início do mês</li><li><b>Preço de dezembro:</b> quem fechar até 31/12 paga $89/mês enquanto ficar. A partir de 1º de janeiro, novos clientes pagam $118/mês.</li></ul></div>
 </div>
 <p><b>Garantia:</b> site no ar em 72h, ou devolvemos o primeiro pagamento.</p>
 <a class="btn" href="{MESSENGER}" target="_blank" rel="noopener">Quero que façam por mim</a>
