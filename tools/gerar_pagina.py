@@ -9,7 +9,7 @@ Grava em ../p/<slug>/index.html
 """
 import json, sys, html, pathlib
 
-MESSENGER = "https://www.facebook.com/messages/t/100070653129857"
+MESSENGER = "https://m.me/100070653129857?text=" + __import__("urllib.parse").parse.quote("Oi Michel! Vi a página e quero conversar.")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 MSGS = [
@@ -53,6 +53,7 @@ th{font-family:"Fraunces",Georgia,serif;font-weight:600}td.n{text-align:right;wh
 .you td{background:var(--blush);font-weight:800}
 .stars{color:var(--gold)}.yes{color:var(--cta);font-weight:800}.no{color:#B0645A;font-weight:800}
 table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{overflow-wrap:anywhere}th.n,td.n{width:4.6em}td[colspan]{white-space:normal;width:auto}@media(max-width:480px){table{font-size:.85rem}th.n,td.n{width:3.9em}}
+.pick{display:block;text-align:center;margin-top:14px;background:var(--cta);color:#fff;font-weight:800;padding:12px 16px;border-radius:999px;text-decoration:none}
 .insight{margin-top:18px;background:var(--sage);border-radius:14px;padding:14px 16px}
 .msg{margin-bottom:18px}.msg h3{font-size:1.2rem;margin-bottom:4px}.msg .why{color:var(--soft);font-size:.95rem;margin-bottom:8px}
 .box{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 46px;font-size:.98rem}
@@ -93,6 +94,11 @@ def build(d):
     loc = f"{cidade}, {estado}" if estado else cidade
     voce = d.get("voce", {})
     concs = d.get("concorrentes", [])[:5]
+    from urllib.parse import quote
+    base = "https://m.me/100070653129857?text="
+    M_297 = base + quote(f"Oi Michel! Sou {nome}, de {cidade}. Quero o plano de $297 + $29/mês.")
+    M_89 = base + quote(f"Oi Michel! Sou {nome}, de {cidade}. Quero o plano de $0 de entrada + $89/mês.")
+    promo = '' if d.get('promo') is False else '<li><b>Preço de dezembro:</b> quem fechar até 31/12 paga $89/mês enquanto ficar. A partir de 1º de janeiro, novos clientes pagam $118/mês.</li>'
     rows = ""
     for c in concs:
         rows += f"<tr><td>{esc(c['nome'])}</td><td class='n'>{stars(c.get('nota'))}</td><td class='n'>{c.get('avaliacoes') or 0}</td><td class='n {'yes' if c.get('site') else 'no'}'>{'Sim' if c.get('site') else 'Não'}</td></tr>"
@@ -157,8 +163,8 @@ def build(d):
 <p>Você continua limpando casas. A gente monta tudo em 72 horas: site em inglês com calculadora de preço, seu perfil no Google configurado, seus perfis no Thumbtack e no Nextdoor escritos em inglês, e um cartão com QR code para pedir avaliações.</p>
 <a class="demo" href="https://coachdebike.github.io/demo/" target="_blank" rel="noopener">Veja um exemplo de site que fazemos</a>
 <div class="plans">
-<div class="plan"><div class="p">$297 <small>+ $29/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Sem fidelidade</li></ul></div>
-<div class="plan"><div class="p">$0 <small>de entrada + $89/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Mensalidade paga no início do mês</li><li><b>Preço de dezembro:</b> quem fechar até 31/12 paga $89/mês enquanto ficar. A partir de 1º de janeiro, novos clientes pagam $118/mês.</li></ul></div>
+<div class="plan"><div class="p">$297 <small>+ $29/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Sem fidelidade</li></ul><a class="pick" href="{M_297}" target="_blank" rel="noopener">Quero este plano</a></div>
+<div class="plan"><div class="p">$0 <small>de entrada + $89/mês</small></div><ul class="inc"><li>Tudo montado em 72h</li><li>Hospedagem e ajustes no site</li><li>Mensalidade paga no início do mês</li>{promo}</ul><a class="pick" href="{M_89}" target="_blank" rel="noopener">Quero este plano</a></div>
 </div>
 <p><b>Garantia:</b> site no ar em 72h, ou devolvemos o primeiro pagamento.</p>
 <a class="btn" href="{MESSENGER}" target="_blank" rel="noopener">Quero que façam por mim</a>
