@@ -98,13 +98,13 @@ def build(d):
     if voce.get("encontrada"):
         rows += f"<tr class='you'><td>{esc(d.get('negocio') or 'Você')} (você)</td><td class='n'>{stars(voce.get('nota'))}</td><td class='n'>{voce.get('avaliacoes') or 0}</td><td class='n'>{'Sim' if voce.get('site') else 'Não'}</td></tr>"
     else:
-        rows += f"<tr class='you'><td>{esc(d.get('negocio') or nome)} (você)</td><td class='n' colspan='3'>Não aparece na busca</td></tr>"
+        rows += f"<tr class='you'><td>{esc(d.get('negocio') or nome)} (você)</td><td class='n' colspan='3'>Não encontramos você entre os 10 primeiros</td></tr>"
     media_av = round(sum((c.get('avaliacoes') or 0) for c in concs) / len(concs)) if concs else 0
     com_site = sum(1 for c in concs if c.get('site'))
     if voce.get("encontrada"):
         insight = f"Quem aparece no topo em {esc(cidade)} tem em média <b>{media_av} avaliações</b>. Você tem <b>{voce.get('avaliacoes') or 0}</b>. {com_site} de {len(concs)} têm site. A diferença entre você e o topo é principalmente avaliações e site, e as duas coisas dá para resolver."
     else:
-        insight = f"Quando uma família procura <i>house cleaning</i> em {esc(cidade)}, ela vê essas empresas, com média de <b>{media_av} avaliações</b>, e não vê você. {com_site} de {len(concs)} têm site. Você não precisa ser a maior; precisa aparecer e passar confiança."
+        insight = f"Quando uma família procura <i>house cleaning</i> em {esc(cidade)}, ela vê essas empresas primeiro, com média de <b>{media_av} avaliações</b>. Se você ainda não tem perfil no Google com avaliações, ela não chega até você. {com_site} de {len(concs)} têm site. Você não precisa ser a maior; precisa aparecer e passar confiança."
     msgs = ""
     for t, why, en in MSGS:
         msgs += f"<div class='msg'><h3>{esc(t)}</h3><p class='why'>{esc(why)}</p><div class='box'><div class='t'>{esc(en)}</div><button class='copy' type='button'>Copiar</button></div></div>"
