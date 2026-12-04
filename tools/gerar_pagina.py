@@ -9,7 +9,7 @@ Grava em ../p/<slug>/index.html
 """
 import json, sys, html, pathlib
 
-MESSENGER = "https://m.me/100070653129857?text=" + __import__("urllib.parse").parse.quote("Oi Michel! Vi a página e quero conversar.")
+MESSENGER = "https://m.me/61597138204087?text=" + __import__("urllib.parse").parse.quote("Oi Michel! Vi a página e quero conversar.")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 MSGS = [
@@ -95,7 +95,7 @@ def build(d):
     voce = d.get("voce", {})
     concs = d.get("concorrentes", [])[:5]
     from urllib.parse import quote
-    base = "https://m.me/100070653129857?text="
+    base = "https://m.me/61597138204087?text="
     M_297 = base + quote(f"Oi Michel! Sou {nome}, de {cidade}. Quero o plano de $297 + $29/mês.")
     M_89 = base + quote(f"Oi Michel! Sou {nome}, de {cidade}. Quero o plano de $0 de entrada + $89/mês.")
     promo = '' if d.get('promo') is False else '<li><b>Preço de dezembro:</b> quem fechar até 31/12 paga $89/mês enquanto ficar. A partir de 1º de janeiro, novos clientes pagam $118/mês.</li>'
