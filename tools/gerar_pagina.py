@@ -128,7 +128,7 @@ def build(d):
 </div></header>
 
 <section><div class="wrap">
-<h2>1. Quem aparece quando uma família procura faxina em {esc(loc)}</h2>
+<h2>1. Quem aparece quando uma família procura limpeza em {esc(loc)}</h2>
 <p>Buscamos <i>house cleaning {esc(cidade)}</i> no Google Maps, do jeito que o cliente faz.</p>
 <div class="card"><table><thead><tr><th>Empresa</th><th class="n">Nota</th><th class="n">Avaliações</th><th class="n">Site</th></tr></thead><tbody>{rows}</tbody></table>
 <div class="insight">{insight}</div></div>
