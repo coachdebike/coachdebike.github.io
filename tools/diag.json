@@ -21,7 +21,7 @@
    },
    {
     "titulo": "O site mostra \"This website was built on Wix\" e um endereço wixsite.com",
-    "texto": "Para o cliente americano, essa faixa e o endereço gratuito passam a impressão de negócio pequeno ou provisório, o contrário das suas avaliações.",
+    "texto": "Para o cliente, essa faixa e o endereço gratuito passam a impressão de negócio pequeno ou provisório, o contrário das suas avaliações.",
     "citacao": "",
     "ajuste": "endereço próprio (ex.: ladiescleaningma.com) e remoção da faixa."
    }
@@ -69,7 +69,7 @@
   "achados": [
    {
     "titulo": "281 avaliações no Google, e a página inicial não mostra nenhuma",
-    "texto": "A página inicial tem bons números (3.528 clientes atendidos), mas não mostra a nota 4.9 do Google nem um único depoimento. É a primeira coisa que o cliente americano procura antes de ligar.",
+    "texto": "A página inicial tem bons números (3.528 clientes atendidos), mas não mostra a nota 4.9 do Google nem um único depoimento. É a primeira coisa que o cliente procura antes de ligar.",
     "citacao": "They are reliable and do an excellent job. We highly recommend them!",
     "ajuste": "colocar a nota 4.9 com as 281 avaliações e 3 depoimentos curtos logo abaixo da foto principal."
    },
@@ -105,7 +105,7 @@
    },
    {
     "titulo": "A nota 5.0 do Google não aparece no site",
-    "texto": "O site tem uma página de depoimentos, mas não mostra a nota nem o número de avaliações do Google, que é o que o cliente americano confere primeiro.",
+    "texto": "O site tem uma página de depoimentos, mas não mostra a nota nem o número de avaliações do Google, que é o que o cliente confere primeiro.",
     "citacao": "Reliable, thorough and trustworthy, highly recommend",
     "ajuste": "colocar \"5.0 com 71 avaliações no Google\" logo abaixo do botão principal."
    },

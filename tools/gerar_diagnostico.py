@@ -72,7 +72,7 @@ def build(c):
 <section class="tint"><div class="wrap"><h2>3 ajustes, com as palavras dos seus clientes</h2>{finds}</div></section>
 <section><div class="wrap">
 <h2>Ajuste mais importante, já pronto: preço na hora</h2>
-<p>O cliente americano quer saber o preço antes de ligar. Esta é a calculadora que entra no seu site atual, com o nome da sua empresa. Mexa nela abaixo. Os valores aqui são de exemplo; no seu site, colocamos a sua tabela.</p>
+<p>O cliente quer saber o preço antes de ligar. Esta é a calculadora que entra no seu site atual, com o nome da sua empresa. Mexa nela abaixo. Os valores aqui são de exemplo; no seu site, colocamos a sua tabela.</p>
 <iframe src="{calc}" title="Calculadora de preço {esc(c['empresa'])}" loading="lazy"></iframe>
 </div></section>
 <section><div class="wrap">

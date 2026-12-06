@@ -123,13 +123,13 @@ def build(d):
 <style>{CSS}</style></head><body>
 <header class="hero"><div class="wrap">
 <div class="brand"><span>✦</span>Schedule Cheio</div>{exemplo}
-<h1>{esc(nome)}, aqui está o seu plano para ter clientes americanos diretos em {esc(cidade)}.</h1>
+<h1>{esc(nome)}, aqui está o seu plano para ter clientes diretos em {esc(cidade)}.</h1>
 <p class="lede">Sem pagar por lead, sem comprar agenda e sem depender de empresa. São quatro partes: quem está pegando os clientes da sua cidade hoje, as mensagens prontas em inglês para fechar, como não perder ligação de cliente e os 3 primeiros passos.</p>
 </div></header>
 
 <section><div class="wrap">
 <h2>1. Quem aparece quando uma família procura faxina em {esc(loc)}</h2>
-<p>Buscamos <i>house cleaning {esc(cidade)}</i> no Google Maps, do jeito que o cliente americano faz.</p>
+<p>Buscamos <i>house cleaning {esc(cidade)}</i> no Google Maps, do jeito que o cliente faz.</p>
 <div class="card"><table><thead><tr><th>Empresa</th><th class="n">Nota</th><th class="n">Avaliações</th><th class="n">Site</th></tr></thead><tbody>{rows}</tbody></table>
 <div class="insight">{insight}</div></div>
 </div></section>
@@ -153,7 +153,7 @@ def build(d):
 <h2>4. Os 3 primeiros passos</h2>
 <ol class="steps">
 <li><b>Crie (ou arrume) o seu perfil no Google Maps</b>Em google.com/business, cadastre como "House cleaning service", escolha "atendo na casa do cliente" para esconder seu endereço e marque as cidades que você atende. O Google costuma pedir uma verificação por vídeo; faça com calma, mostrando seu material de trabalho.</li>
-<li><b>Consiga as 5 primeiras avaliações esta semana</b>Mande a mensagem de avaliação (a 5ª acima) para <i>todos</i> os seus clientes atuais. Cinco avaliações já tiram você do zero, e a família americana confia mais em quem tem avaliação.</li>
+<li><b>Consiga as 5 primeiras avaliações esta semana</b>Mande a mensagem de avaliação (a 5ª acima) para <i>todos</i> os seus clientes atuais. Cinco avaliações já tiram você do zero, e a família confia mais em quem tem avaliação.</li>
 <li><b>Tenha um lugar para mandar o cliente</b>Um site simples com seu preço, suas fotos e um botão de ligar faz o cliente confiar antes de falar com você. Sem ele, você depende de convencer cada pessoa por mensagem.</li>
 </ol>
 </div></section>
